@@ -1,0 +1,8 @@
+{
+  "name": "Nexus AI",
+  "description": "A comprehensive AI assistant optimized for Android, featuring Chat, Vision analysis, and Real-time Voice interaction powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
